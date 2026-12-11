@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post News - Global Pulse News</title>
+</head>
+<body>
+
+    <h1>GLOBAL PULSE NEWS</h1>
+    <hr>
+
+    <a href="abc.html">HOME</a> |
+    <a href="post.html">POST NEWS</a> |
+    <a href="search.html">SEARCH</a> |
+    <a href="profile.html">PROFILE</a>
+
+    <hr>
+
+    <h2>Publish a News Article</h2>
+
+    <form action="abc.html" method="get">
+        <p>
+            <label>Headline:</label><br>
+            <input type="text" name="title" placeholder="Enter news headline" required>
+        </p>
+
+        <p>
+            <label>Category:</label><br>
+            <select name="category">
+                <option value="world">World</option>
+                <option value="science">Science</option>
+                <option value="sports">Sports</option>
+                <option value="environment">Environment</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Article Content:</label><br>
+            <textarea name="content" rows="6" cols="45" placeholder="Write the full news story here..." required></textarea>
+        </p>
+
+        <button type="submit">PUBLISH ARTICLE</button>
+    </form>
+
+    <hr>
+    <a href="abc.html">Back to Home</a>
+
+</body>
+</html>
